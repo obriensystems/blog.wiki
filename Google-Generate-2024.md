@@ -34,6 +34,43 @@ https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-GVA_
 - Observatories
 - National Laboratories
 ## Google Offices
+### Order of Operations - 11 offices
+
+train
+- manchester 6h
+
+tgv
+- Heathrow
+- Paris
+- brussels
+- london
+
+fly to dublin
+- dublin
+
+fly to frankfurt (30h)
+- frankfurt - tr: 6:16 $60L
+- bremen - 45
+- bremerhaven 
+- bremen 120
+- hamburg 120
+- berlin 4:50
+- Prague 11h
+- zurich  4h
+- munich 4.5h
+- frankfurt
+
+
+
+fly to copenhagen
+- copenhagen 6h
+- stockholm
+
+
+fly
+
+- dublin
+
 ### London 77500/4500
 ### Dublin 67300/5100
 ### Zurich 45000/4490

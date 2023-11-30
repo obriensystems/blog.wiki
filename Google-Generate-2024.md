@@ -33,7 +33,24 @@ https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-GVA_
 - B1 base
 - Observatories
 - National Laboratories
-- Google Offices
+## Google Offices
+### London 77500/4500
+### Dublin 67300/5100
+### Zurich 45000/4490
+### Paris 33000/2080
+### Munich 21200/1250
+### Krakow 15800/1460
+### Berlin 14100/550
+### Hamburg 10100/650
+### Milan 9700/340
+### Stockholm 9000/500
+### Copenhagen 5700/120
+### Brussels 5300/280
+### Wroclaw polan 4500/580
+### Prague Chechia 3926/50
+### Oslo 3900/60
+### Frankfurt 1862/70
+### Manchester 630/20
 
 ## Before Actual
 - London Google Office
